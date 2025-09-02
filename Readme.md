@@ -1,10 +1,10 @@
-# 📊 Student Marks & Grades Summary
+#  Student Marks & Grades Summary
 
 This is a simple Python project developed by **Kajal Kumari**, B.Sc. CSDA, IIT Patna, to calculate and summarize student marks, average, grades, class average, and topper based on their scores in 3 subjects.
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 student-marks-summary/
@@ -14,7 +14,7 @@ student-marks-summary/
 
 ---
 
-## 🚀 Features
+##  Features
 
 * Accepts student names and their marks in 3 subjects
 * Calculates:
@@ -28,7 +28,7 @@ student-marks-summary/
 
 ---
 
-## 🧠 Grading System
+##  Grading System
 
 | Average Marks | Grade |
 | ------------- | ----- |
@@ -40,14 +40,14 @@ student-marks-summary/
 
 ---
 
-## 📊 Requirements
+##  Requirements
 
 * Python 3.6 or above
 * No external libraries required
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 1. Clone the repository:
 
@@ -66,7 +66,7 @@ student-marks-summary/
 
 ---
 
-## ✅ Sample Output
+##  Sample Output
 
 ```
 --- Student Summary Report ---
@@ -80,7 +80,7 @@ Topper: Priya with average 95.0 and grade A
 
 ---
 
-## 🛠️ Future Enhancements
+##  Future Enhancements
 
 * Add CSV file input/output support
 * Create a GUI using Tkinter
@@ -88,7 +88,7 @@ Topper: Priya with average 95.0 and grade A
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Kajal Kumari**
 B.Sc. Computer Science and Data Analytics
@@ -98,3 +98,4 @@ GitHub: [https://github.com/kajalkumari13](https://github.com/kajalkumari13)
 ---
 
 > 🎓 *This project demonstrates fundamental Python programming skills including loops, functions, conditionals, and data handling.*
+
