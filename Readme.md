@@ -52,7 +52,7 @@ student-marks-summary/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/yourusername/student-marks-summary.git
+   git clone https://github.com/kajalkumari13/student-marks-summary.git
    cd student-marks-summary
    ```
 
@@ -98,4 +98,5 @@ GitHub: [https://github.com/kajalkumari13](https://github.com/kajalkumari13)
 ---
 
 > 🎓 *This project demonstrates fundamental Python programming skills including loops, functions, conditionals, and data handling.*
+
 
